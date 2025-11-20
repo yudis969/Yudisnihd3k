@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yudis - Portofolio Akuntansi Emas</title>
+    <!-- Memuat Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Font Inter untuk tampilan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Konfigurasi Tailwind untuk warna dan font kustom */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // Warna dasar hutan yang gelap dan pekat
+                        'jungle-dark': '#182313', 
+                        // Warna emas, menggunakan amber sebagai dasar dengan gradien
+                        'gold-accent': '#FFD700', 
+                        // Warna tekstur tanah
+                        'earth-brown': '#332900', 
+                    },
+                    backgroundImage: {
+                        // Tekstur untuk meniru kelebatan hutan (menggunakan gradien agar tidak perlu gambar eksternal)
+                        'jungle-texture': 'linear-gradient(to top right, rgba(24, 35, 19, 0.9), rgba(51, 41, 0, 0.2)), url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Cpath d=\'M 0 0 L 50 100 L 100 0 Z\' fill=\'%231a2b1a\' opacity=\'0.2\'/%3E%3C/svg%3E")',
+                    }
+                }
+            }
+        }
+
+        /* Styling kustom untuk simulasi daun dan bayangan hutan */
+        .card-gold-ring {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            border: 2px solid transparent;
+            border-image: linear-gradient(to right, #FFD700, #DAA520, #B8860B) 1;
+            background-color: rgba(24, 35, 19, 0.85); /* Sedikit transparan untuk melihat tekstur latar */
+            backdrop-filter: blur(5px);
+        }
+
+        /* Animasi berdenyut untuk elemen emas (efek harta karun) */
+        @keyframes pulse-gold {
+            0%, 100% { box-shadow: 0 0 10px rgba(255, 215, 0, 0.5), 0 0 20px rgba(255, 215, 0, 0.3); }
+            50% { box-shadow: 0 0 20px rgba(255, 215, 0, 0.8), 0 0 40px rgba(255, 215, 0, 0.5); }
+        }
+
+        .gold-glow {
+            animation: pulse-gold 3s infinite alternate;
+        }
+
+        /* Style untuk ikon dinosaurus (menggunakan emoji sebagai aset ringan) */
+        .dino-icon {
+            font-size: 1.5rem;
+            line-height: 1;
+        }
+
+    </style>
+</head>
+<body class="bg-jungle-dark bg-jungle-texture min-h-screen text-gray-200 font-sans p-4 sm:p-8">
+
+    <!-- Header / Pemburu Emas -->
+    <header class="text-center mb-12">
+        <div class="inline-block p-4 rounded-xl card-gold-ring gold-glow">
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-gold-accent tracking-wider uppercase mb-1 drop-shadow-lg">
+                YUDIS
+            </h1>
+            <p class="text-lg sm:text-xl font-medium text-amber-300">
+                Pelajar Akuntansi | The Golden Hunter <span class="dino-icon" role="img" aria-label="Dinosaur">🦖</span>
+            </p>
+        </div>
+    </header>
+
+    <!-- Konten Utama Portofolio -->
+    <main class="max-w-4xl mx-auto space-y-12">
+
+        <!-- Bagian 1: Ringkasan & Filosofi (Filosofi Dino Akuntan) -->
+        <section class="p-6 sm:p-8 rounded-xl card-gold-ring">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gold-accent mb-4 border-b border-amber-500 pb-2">
+                <span class="dino-icon" role="img" aria-label="Raptor">🦕</span> Rangkuman: Analis di Hutan Data
+            </h2>
+            <p class="text-gray-300 leading-relaxed">
+                Saya Yudis, seorang pelajar yang bersemangat dalam menjelajahi hutan lebat dunia Akuntansi. Seperti Dinosaurus yang tangkas, saya berfokus pada ketepatan, analisis detail, dan pencarian "harta karun" (data keuangan yang berharga).
+                Berbekal pengetahuan dari SMK Dewi Sartika, saya siap memproses dan menyajikan data keuangan dengan akurat dan rapi.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
+                <span class="px-3 py-1 bg-amber-600/30 text-gold-accent rounded-full ring-1 ring-gold-accent">#Akuntansi</span>
+                <span class="px-3 py-1 bg-amber-600/30 text-gold-accent rounded-full ring-1 ring-gold-accent">#DataHunter</span>
+                <span class="px-3 py-1 bg-amber-600/30 text-gold-accent rounded-full ring-1 ring-gold-accent">#JungleAesthetics</span>
+            </div>
+        </section>
+
+        <!-- Bagian 2: Riwayat Pendidikan (Jalur Emas) -->
+        <section class="p-6 sm:p-8 rounded-xl card-gold-ring">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gold-accent mb-4 border-b border-amber-500 pb-2">
+                <span class="dino-icon" role="img" aria-label="Egg">🥚</span> Riwayat Pendidikan: Pintu Masuk Hutan
+            </h2>
+            <div class="space-y-4">
+                <div class="border-l-4 border-gold-accent pl-4">
+                    <h3 class="text-xl font-semibold text-amber-300">SMK Dewi Sartika</h3>
+                    <p class="text-sm text-gray-400">Tahun (Contoh: 2021 - Sekarang)</p>
+                    <p class="mt-1">
+                        **Jurusan: Akuntansi.**
+                        Fokus utama pada pembukuan, laporan keuangan, dan perpajakan. Mendalami analisis transaksi untuk memastikan setiap "jejak kaki" data tercatat dengan benar.
+                    </p>
+                </div>
+                <div class="border-l-4 border-gold-accent/50 pl-4 text-gray-400">
+                    <h3 class="text-lg font-semibold">Tingkat Pendidikan Sebelumnya</h3>
+                    <p class="text-sm">Sertakan detail SMP/MTs Anda di sini.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian 3: Keahlian (Senjata Sang Dinosaurus) -->
+        <section class="p-6 sm:p-8 rounded-xl card-gold-ring">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gold-accent mb-4 border-b border-amber-500 pb-2">
+                <span class="dino-icon" role="img" aria-label="Claw">🦴</span> Keahlian: Senjata Utama
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Keahlian Akuntansi -->
+                <div class="bg-earth-brown/50 p-4 rounded-lg">
+                    <h3 class="text-lg font-semibold text-gold-accent">Akuntansi & Keuangan</h3>
+                    <ul class="list-none space-y-1 mt-2">
+                        <li class="flex items-center"><span class="dino-icon text-xs mr-2 text-gold-accent">•</span> Pembuatan Jurnal & Buku Besar</li>
+                        <li class="flex items-center"><span class="dino-icon text-xs mr-2 text-gold-accent">•</span> Penyusunan Laporan Keuangan (Neraca, Laba Rugi)</li>
+                        <li class="flex items-center"><span class="dino-icon text-xs mr-2 text-gold-accent">•</span> Dasar Perpajakan (Contoh: PPN/PPH)</li>
+                    </ul>
+                </div>
+                <!-- Keahlian Teknis & Soft Skills -->
+                <div class="bg-earth-brown/50 p-4 rounded-lg">
+                    <h3 class="text-lg font-semibold text-gold-accent">Teknis & Interpersonal</h3>
+                    <ul class="list-none space-y-1 mt-2">
+                        <li class="flex items-center"><span class="dino-icon text-xs mr-2 text-gold-accent">•</span> Microsoft Excel (Mahir)</li>
+                        <li class="flex items-center"><span class="dino-icon text-xs mr-2 text-gold-accent">•</span> Komunikasi dan Kerja Tim</li>
+                        <li class="flex items-center"><span class="dino-icon text-xs mr-2 text-gold-accent">•</span> Teliti dan Berorientasi Detail</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian 4: Kontak (Jalur Komunikasi) -->
+        <section class="p-6 sm:p-8 rounded-xl card-gold-ring">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gold-accent mb-4 border-b border-amber-500 pb-2">
+                <span class="dino-icon" role="img" aria-label="Map">🗺️</span> Hubungi Sang Pemburu
+            </h2>
+            <p class="text-gray-300 mb-4">
+                Jika Anda ingin bekerja sama atau sekadar menyapa, jangan ragu untuk menghubungi saya melalui jalur yang tersedia:
+            </p>
+            <form id="contactForm">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Nama Anda" class="w-full p-3 rounded-lg bg-jungle-dark border border-gold-accent/50 focus:border-gold-accent focus:ring-1 focus:ring-gold-accent transition" required>
+                    <input type="email" placeholder="Email Anda" class="w-full p-3 rounded-lg bg-jungle-dark border border-gold-accent/50 focus:border-gold-accent focus:ring-1 focus:ring-gold-accent transition" required>
+                </div>
+                <textarea placeholder="Pesan Anda (Sebutkan Proyek atau Kebutuhan)" rows="4" class="w-full mt-4 p-3 rounded-lg bg-jungle-dark border border-gold-accent/50 focus:border-gold-accent focus:ring-1 focus:ring-gold-accent transition" required></textarea>
+                <button type="submit" class="w-full mt-4 p-3 rounded-lg bg-gold-accent text-jungle-dark font-bold hover:bg-amber-400 transition transform hover:scale-[1.02] active:scale-100 gold-glow">
+                    Kirim Pesan <span class="dino-icon" role="img" aria-label="Send">🚀</span>
+                </button>
+            </form>
+            <div id="messageBox" class="hidden mt-4 p-3 text-center rounded-lg bg-green-900/50 text-gold-accent"></div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-12 text-center text-gray-500 text-sm">
+        <p>&copy; 2025 Portofolio Yudis. Desain oleh Developer Berpengalaman.</p>
+    </footer>
+
+    <!-- Logika JavaScript untuk simulasi kirim pesan -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const messageBox = document.getElementById('messageBox');
+            messageBox.classList.remove('hidden');
+            messageBox.textContent = 'Pesan Anda berhasil dikirim! Yudis akan segera meninjau jejak komunikasi ini. (Ini hanya simulasi pengiriman).';
+            
+            // Logika untuk reset form setelah 5 detik
+            setTimeout(() => {
+                this.reset();
+                messageBox.classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+
+</body>
+</html>
